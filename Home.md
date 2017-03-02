@@ -1,9 +1,6 @@
-Quelques références techniques : 
+Quelques projets allant dans notre sens : 
 
-tous les liens de https://news.ycombinator.com/item?id=13773813
-
-
-[Ce concept](http://www.greenfoot.org/frames/) pourrait être très intéressant pour **l'édition des fichiers YAML**. A priori, l'utilisation exclusive de raccourcis clavier est exclue (comme [ici](https://www.timmclean.net/json-editor/))
+[Ce concept](http://www.greenfoot.org/frames/) pourrait être très intéressant pour **l'édition des fichiers YAML**. A priori, l'utilisation exclusive de raccourcis clavier est exclue, c'est trop 'tech', même si c'est un gros gain de productivité justement pour les développeurs (comme [ici](https://www.timmclean.net/json-editor/))
 
 L'idée serait de limiter les erreurs dans un premier temps : 
 
@@ -11,3 +8,5 @@ L'idée serait de limiter les erreurs dans un premier temps :
 - ne pas le laisser faire des erreurs d'indentation
 
 [Lamdu](https://github.com/lamdu/lamdu) est un langage et REPL Haskell pour coder en voyant les valeurs de chaque expression.
+
+[Conversation Hacker News](https://news.ycombinator.com/item?id=13773813) intéressante.
