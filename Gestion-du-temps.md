@@ -18,3 +18,5 @@ Par exemple, l'indemnité de congés payés nécessite de manipuler le salaire p
 - les deux points précédents permettent de faire une simulation simplifiée à la volée (par exemple une feuille de paie) sur une période abstraite non ancrée dans le calendrier. Mais une simulation qui se veut proche de la réalité ou qui veut par exemple calculer des aides (sociales, entreprise) doit s'ancrer dans une période concrête.
 
 Cela permet par exemple de calculer le salaire de l'employé sur les 3 derniers mois, pour lui verser une aide sociale. Ou de vérifier que le contrat qui lie l'employé à l'entreprise a été signé dans les 6 derniers mois, pour verser à celle-ci une aide à l'embauche.
+
+Voir la [doc](https://doc.openfisca.fr/coding-the-legislation/35_periods.html#calculating-dependencies-for-a-specific-period) d'OpenFisca sur le sujet. 
