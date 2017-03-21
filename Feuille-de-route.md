@@ -30,16 +30,11 @@ Mais plutôt à ceci :
 
 
 Pour le besoin du surcoût CDD, nous avons implémenté les mécanismes suivants :
-| Results |   |             |       |       |        |       |
-|:-------:|---|-------------|-------|-------|--------|-------|
-| No      |   | Competition | John  | Adam  | Robert | Paul  |
-| 1       |   | Swimming    |  1:30 |  2:05 |   1:15 |  1:41 |
-| 2       |   | Running     | 15:30 | 14:10 |  15:45 | 16:00 |
-| 3       |   | Shooting    |   70% |   55% |    90% |   88% |
+
 
 - opérations de base         [*, /, +, -]
 - comparaisons numériques    [<, <=, >, >=]
-- égalité
+- test d'égalité
 
 - l'une de ces conditions   [liste de conditions]
 - toutes ces conditions     [liste de conditions]
@@ -51,7 +46,8 @@ Pour prendre en compte toutes les cotisations du droit commun sur les salariés 
 
 - barèmes en taux marginaux
 - plafonnement de l'assiette d'une multiplication
-- mécanisme de composantes : beaucoup de cotisations sont dues par le salarié et par l'employeur. Plutôt que d'en déclarer deux identiques au taux prêt, nous permettront la spécialisation par composantes.
+- mécanisme de composantes
+Beaucoup de cotisations sont dues par le salarié et par l'employeur. Plutôt que d'en déclarer deux identiques au taux prêt, nous permettront la spécialisation par composantes.
 ...
 - test d'inclusion [variable ⊂ liste de valeurs]
 
