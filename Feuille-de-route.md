@@ -1,7 +1,7 @@
 Fonctionnalités à venir... 
 ----------------------
 
-> Lisez au préalable la description de la dernière [note de version](https://github.com/laem/syso/releases/tag/v0.1-cdd-alpha)
+> Lisez au préalable la description de la dernière [note de version](https://github.com/laem/syso/releases/tag/v0.1-cdd-alpha) pour savoir où on en est.
 
 🗓 **Étoffer la base de règles**.
 
