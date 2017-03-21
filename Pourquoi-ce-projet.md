@@ -23,9 +23,9 @@ L'idée de ce projet est de prendre clairement parti, en inscrivant toute la log
 
 Ce site présente une première version de cette syntaxe. Voir la dernière [note de version](https://github.com/laem/syso/releases/) pour plonger dedans. 
 
-> * il couvre notamment les 3 grands domaines impôts sur le revenu, prestations sociales et prélèvements sur les salaires. Ceci grâce au travail de l'Institut des Politiques Publiques, d'Étalab et de l'Incubateur des Services numériques, services de l'État, ainsi qu'un certain nombre d'autres acteurs.
+> (*) il couvre notamment les 3 grands domaines impôts sur le revenu, prestations sociales et prélèvements sur les salaires. Ceci grâce au travail de l'Institut des Politiques Publiques, d'Étalab et de l'Incubateur des Services numériques, services de l'État, ainsi qu'un certain nombre d'autres acteurs.
 
-> ** Numpy est une brique logicielle permettant, pour simplifier, au moteur de simuler des populations entières (millions d'individus) sur nos ordinateurs portables. Eh oui, les processeurs qui font tourner nos ordinateurs et smartphones sont souvent mal exploités !
+> (**) Numpy est une brique logicielle permettant, pour simplifier, au moteur de simuler des populations entières (millions d'individus) sur nos ordinateurs portables. Eh oui, les processeurs qui font tourner nos ordinateurs et smartphones sont souvent mal exploités !
 
 
 X = Créateurs de formulaire
