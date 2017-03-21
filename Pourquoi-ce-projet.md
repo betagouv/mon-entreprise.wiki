@@ -27,10 +27,14 @@ Ce site présente une première version de cette syntaxe. Voir la dernière [not
 
 > ** Numpy est une brique logicielle permettant, pour simplifier, au moteur de simuler des populations entières (millions d'individus) sur nos ordinateurs portables. Eh oui, les processeurs qui font tourner nos ordinateurs et smartphones sont souvent mal exploités !
 
+
 X = Créateurs de formulaire
 -------------------------------
 
 Comparer avec G6K développé par [service-public.fr](http://service-public.fr/)
+
 Comparer avec l'outil Ruby de GDS.
+
 Comparer avec TypeForm ?
+
 Comparer avec TPS ?
