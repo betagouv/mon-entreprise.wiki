@@ -11,7 +11,9 @@ L'objectif est évidemment de l'étendre, et ça tombe bien : la syntaxe des rè
 
 🗓 **Une base documentaire explorable**.
 
-Le fait que nos règles sont simplement de la donnée (dit autrement, un code déclaratif plutôt qu'impératif; ou encore, une description de ce que l'on veut plutôt que des étapes pour y arriver) permettra aussi une meilleure exploration du domaine : je veux toutes les règles spécifiques au régime d'Alsace-Moselle, j'y ajoute la contrainte régime agricol; je demande toutes les indemnités, ou toutes les cotisations dues par le salarié dans la branche santé de la sécurité sociale; je cherche toutes les cotisations qui sont des barèmes (ex. AGIRC).
+Le fait que nos règles sont simplement de la donnée (dit autrement, un code déclaratif plutôt qu'impératif; ou encore, une description de ce que l'on veut plutôt que des étapes pour y arriver) permettra aussi une meilleure exploration du domaine :  
+
+> je veux toutes les règles spécifiques au régime d'Alsace-Moselle, j'y ajoute la contrainte régime agricol; je demande toutes les indemnités, ou toutes les cotisations dues par le salarié dans la branche santé de la sécurité sociale; je cherche toutes les cotisations qui sont des barèmes (ex. AGIRC).
 
 Dans le navigateur, la navigation sera possible d'une règle à l'autre, et les mécanismes utilisés pour construire les règles seront explicités. 
 
