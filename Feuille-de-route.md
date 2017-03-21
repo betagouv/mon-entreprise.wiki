@@ -46,12 +46,10 @@ Pour prendre en compte toutes les cotisations du droit commun sur les salariés 
 
 - barèmes en taux marginaux
 - plafonnement de l'assiette d'une multiplication
-- mécanisme de composantes
-Beaucoup de cotisations sont dues par le salarié et par l'employeur. Plutôt que d'en déclarer deux identiques au taux prêt, nous permettront la spécialisation par composantes.
-...
+- mécanisme de composantes : beaucoup de cotisations sont dues par le salarié et par l'employeur. Plutôt que d'en déclarer deux identiques au taux prêt, nous permettront la spécialisation par composantes.
 - test d'inclusion [variable ⊂ liste de valeurs]
 
-Evidemment, les règles des aides aux entreprise requéront d'autres mécanismes encore :
+Évidemment, les règles des aides aux entreprise requerront d'autres mécanismes encore :
 
 - annulation d'autres obligations [liste de variables cibles]
 
@@ -71,17 +69,17 @@ Le simulateur et les règles sont aujourd'hui limitées à un calcul théorique 
 
 C'est donc une simplification de la réalité. Mais pourtant, étant donné que la cotisation _majoration CDD_ est assise notamment sur cette indemnité, il peut-être intéressant de provisionner cette régularisation future.
 
-De la même façon, même si la période la plus courant pour parler du salaire est probablement le mois, ce n'est pas le cas pour un certain nombre de professions (dont beaucoup de CDD courts, les services à la personne...) qui préféreraient parler de salaire horaire. Idem pour le temps partiel qui peut être défini par rapport au 151.66 heures légales de travail par mois.
+De la même façon, même si la période la plus courante pour parler du salaire est probablement le mois, ce n'est pas le cas pour un certain nombre de professions (dont beaucoup de CDD courts, les services à la personne...) qui préféreraient parler de salaire horaire. Idem pour le temps partiel qui peut être défini par rapport aux 151.66 heures légales de travail par mois.
 
-Les règles pourront donc utiliser des mécanismes de transformations temporelles pour absorber ces cas divers tout en restant lisibles.
+Des mécanismes de transformations temporelles devront être ajoutés pour pour couvrir ces cas divers tout en gardant les règles lisibles.
 
-🗓 **Une bare de précision dans le formulaire**.
+🗓 **Une barre d'avancement dans le formulaire**.
 
 Dans le domaine des prélèvements sur le salaire, certains éléments entraînent une incertitude importante sur le résultat final (ex. le prix final d'une embauche en CDI) : c'est le cas du salaire évidemment, du taux AT/MP (pouvant atteindre 100% du salaire pour certaines professions!).
 
-Mais une fois ces inconnues satisfaites, chaque élément introduit une variation de quelques pourcents : cadre/non-cadre, effectif entreprise, embauche dans une entreprise / association etc.
+Mais une fois ces inconnues satisfaites, chaque autre élément introduit une variation de quelques pourcents : cadre/non-cadre, effectif entreprise, embauche dans une entreprise / association etc.
 
-Nous pouvons essayer de calcul cet intervalle et afficher une barre de précision à l'utilisateur, en € ou en % du salaire. L'usager qui veut une estimation rapide du coût saura quand s'arrêter. Celui qui veut tout le détail ira peut-être jusqu'au bout.
+Nous envisageons de calculer cet intervalle et afficher une barre de précision à l'utilisateur, en € ou en % du salaire. L'usager qui veut une estimation rapide du coût saura quand s'arrêter. Celui qui veut tout le détail ira peut-être jusqu'au bout.
 
 
 🗓 **L'édition collaborative des règles**.
