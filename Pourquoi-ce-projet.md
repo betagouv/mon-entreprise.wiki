@@ -1,2 +1,36 @@
+Pourquoi ce projet alors que X existe ?
 
-Yo
+X = Moteurs de calcul
+---------------------
+
+Il existe aujourd'hui un certain nombre de simulateurs du système social français. OpenFisca, ouvert, relativement étendu et collaboratif en est un représentant inédit.*
+
+OpenFisca permet aujourd'hui de faire des simulations économiques (menant à des rapports de politique publique, ou à des travaux de recherche), et des services numériques de type simulateur en ligne. C'est un calculateur numérique : on lui donne une situation (ex. une famille avec deux parents salariés ayant un certain revenu brut et un enfant scolarisé), on lui demande des variables de sortie (ex. le revenu net, le revenu après impôts), et on en obtient les résultats sous forme de liste variable:valeur (revenu du ménage après impôts : 3000€).
+
+OpenFisca est bâti comme le sont beaucoup de serveurs : du code métier (ex. comment votre cotisation de retraite est calculée), et une API Web pour servir des interfaces. Une particularité cependant : le moteur (OpenFisca Core) est (de mieux en mieux) séparé du code métier du pays initial (OpenFisca France), ce qui a permis à d'autres pays de se lancer (pour l'instant, la Tunisie et le Sénégal).
+
+Le code métier, comme le moteur d'exécution, est écrit en Python, langage très commun, et en Numpy **. Ces choix historiques entraînent trois limitations importantes :
+
+- les règles (le code représentant la législation) ne sont pas réutilisables en dehors d'OpenFisca (il est très spécifique et surtout difficile à _parser_)
+- il faut être développeur pour lire ou modifier ces règles, et se former au calcul vectoriel
+- le moteur est destiné (et limité) à fournir des résultats purement numériques.
+
+Le développement de toute une gamme d'applications est fortement compliqué par ces limitations. Un simulateur Web devra lui-même connaître la liste des lignes d'une fiche de paie pour en afficher les valeurs numériques; on ne peut construire une vue pédagogique dans le navigateur qui explique les calculs; le code métier est ouvert (disponible en ligne) mais très complexe; les outils d'exploration de la législation sont très coûteux à construire et maintenir; etc.
+
+Une simplification a été faite dans cet exposé : le code métier est aujourd'hui en partie externalisé dans des paramètres contenant les nombres historisés utilisés par les règles de calcul. Par exemple, les valeurs historisées de votre taux de cotisation de retraite complémentaire, ou celles du SMIC. Contrairement au code métier, ces paramètres sont théoriquement de la donnée facilement exploitable par d'autres applications : on peut par exemple les visualiser sous forme de tableaux. Malheureusement, la loi est souvent complexe, et l'on s'en apercevra vite : par exemple, il y a deux retraites complémentaires dans le régime général : pour les cadres et les non-cadres. Il y a donc de la logique passive incrustée dans ces paramètres, exploitée par le code métier pour pouvoir calculer la bonne valeur de votre cotisation retraite.
+
+L'idée de ce projet est de prendre clairement parti, en inscrivant toute la logique métier sous forme passive dans de la donnée. Dans notre exemple, c'est toute la description de la retraite et son calcul (des références législatives, un barème à taux marginal, des exceptions etc.) qui seront inscrits dans une base de règles lisible. Différents moteurs d'exécution pourront exploiter cette donnée pour construire les applications aujourd'hui manquantes. Il faut donc définir une nouvelle syntaxe, un format de données assez expressif pour être lisible et agréable à écrire (car il faudra tout réécrire à la main !), ainsi qu'interprétable par un programme.
+
+Ce site présente une première version de cette syntaxe. Voir la dernière [note de version](https://github.com/laem/syso/releases/) pour plonger dedans. 
+
+> * il couvre notamment les 3 grands domaines impôts sur le revenu, prestations sociales et prélèvements sur les salaires. Ceci grâce au travail de l'Institut des Politiques Publiques, d'Étalab et de l'Incubateur des Services numériques, services de l'État, ainsi qu'un certain nombre d'autres acteurs.
+
+> ** Numpy est une brique logicielle permettant, pour simplifier, au moteur de simuler des populations entières (millions d'individus) sur nos ordinateurs portables. Eh oui, les processeurs qui font tourner nos ordinateurs et smartphones sont souvent mal exploités !
+
+X = Créateurs de formulaire
+-------------------------------
+
+Comparer avec G6K développé par [service-public.fr](http://service-public.fr/)
+Comparer avec l'outil Ruby de GDS.
+Comparer avec TypeForm ?
+Comparer avec TPS ?
