@@ -3,6 +3,11 @@ Fonctionnalités à venir...
 
 > Lisez au préalable la description de la dernière [note de version](https://github.com/laem/syso/releases/tag/v0.1-cdd-alpha)
 
+🗓 **Étoffer la base de règles**.
+
+Aujourd'hui, seuls les 4 cotisations/indemnités spécifiques au CDD (et la vingtaine de variables intermédiaires associées) peuplent la base de règles. 
+
+L'objectif est évidemment de l'étendre, et ça tombe bien : la syntaxe des règles a été mise en pratique sur le cas restreint du CDD, mais conçue pour satisfaire le cas beaucoup plus large des cotisations, taxes, réductions et aides du simulateur de coût d'embauche. Elles sont donc présentes dans le dépôt, mais brouillonnes, inexactes ou pas à jour.  Reste donc à les reprendre une à une 😁...
 
 🗓 **Une base documentaire explorable**.
 
