@@ -1,3 +1,5 @@
+L'enjeu est de construire un éditeur du code YAML représentant les règles. 
+
 Quelques projets allant dans notre sens : 
 
 [Ce concept](http://www.greenfoot.org/frames/) pourrait être très intéressant pour **l'édition des fichiers YAML**. A priori, l'utilisation exclusive de raccourcis clavier est exclue, c'est trop 'tech', même si c'est un gros gain de productivité justement pour les développeurs (comme [ici](https://www.timmclean.net/json-editor/))
