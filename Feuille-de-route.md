@@ -26,6 +26,7 @@ La tâche s'apparente non pas à ça :
 ![](https://www.tuxboard.com/photos/2014/08/chateau-de-sable-petites-briques.jpg)
 
 Mais plutôt à ceci : 
+
 ![](https://s-media-cache-ak0.pinimg.com/736x/97/9f/51/979f51717385d32fdc686506d7474529.jpg)
 
 
