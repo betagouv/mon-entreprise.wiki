@@ -3,13 +3,13 @@ Fonctionnalités à venir...
 
 > Lisez au préalable la description de la dernière [note de version](https://github.com/laem/syso/releases/tag/v0.1-cdd-alpha) pour savoir où on en est.
 
-🗓 **Étoffer la base de règles**.
+### 🗓 **Étoffer la base de règles**.
 
 Aujourd'hui, seuls les 4 cotisations/indemnités spécifiques au CDD (et la vingtaine de variables intermédiaires associées) peuplent la base de règles. 
 
 L'objectif est évidemment de l'étendre, et ça tombe bien : la syntaxe des règles a été mise en pratique sur le cas restreint du CDD, mais conçue pour satisfaire le cas beaucoup plus large des cotisations, taxes, réductions et aides du simulateur de coût d'embauche. Elles sont donc présentes dans le dépôt, mais brouillonnes, inexactes ou pas à jour.  Reste donc à les reprendre une à une 😁...
 
-🗓 **Une base documentaire explorable**.
+### 🗓 **Une base documentaire explorable**.
 
 Nos règles sont de la donnée (stockées dans le format YAML, sympa pour les humains et toujours lisible par un programme). Dit autrement, nos règles sont un code déclaratif plutôt qu'impératif, ou encore, une description de ce que l'on veut plutôt que des étapes pour y arriver. 
 
@@ -30,7 +30,7 @@ Le moteur transforme cette description en opération pour les calculs, et peut e
 
 Dans le navigateur, la navigation sera possible d'une règle à l'autre, et les mécanismes utilisés pour construire les règles seront explicités. 
 
-🗓 **Compléter le jeu de mécanismes**.
+### 🗓 **Compléter le jeu de mécanismes**.
 
 On entend souvent dire que l'imagination du législateur est infinie, et produit donc des règles d'une complexité impressionnante. A première vue, c'est terrifiant, mais en réalité, le nombre de mécanismes utilisés est relativement limité, en tout cas sur le domaine des prélèvements sur le salaire.
 
@@ -68,7 +68,7 @@ Pour prendre en compte toutes les cotisations du droit commun sur les salariés 
 - annulation d'autres obligations [liste de variables cibles]
 
 
-🗓 **Un meilleur système d'entité**.
+### 🗓 **Un meilleur système d'entité**.
 
 Le simulateur de coût d'embauche est aujourd'hui limité par la simplification "un salarié - une entreprise - un établissement".
 
@@ -77,7 +77,7 @@ Or, le taux AT/MP est attaché à un établissement; la taxe sur les salaires se
 Un bon système d'entités permet aussi de rendre le formulaire plus intuitif, et réutilisable par exemple pour simuler plusieurs contrats de travail.
 
 
-🗓 **Une flexibilité sur les périodes**.
+### 🗓 **Une flexibilité sur les périodes**.
 
 Le simulateur et les règles sont aujourd'hui limitées à un calcul théorique sur le mois. En particulier, l'_indemnité de fin de contrat_, à verser en fin de contrat, est étalée sur le nombre de mois du contrat.
 
@@ -87,7 +87,7 @@ De la même façon, même si la période la plus courante pour parler du salaire
 
 Des mécanismes de transformations temporelles devront être ajoutés pour pour couvrir ces cas divers tout en gardant les règles lisibles.
 
-🗓 **Une barre d'avancement dans le formulaire**.
+### 🗓 **Une barre d'avancement dans le formulaire**.
 
 Dans le domaine des prélèvements sur le salaire, certains éléments entraînent une incertitude importante sur le résultat final (ex. le prix final d'une embauche en CDI) : c'est le cas du salaire évidemment, du taux AT/MP (pouvant atteindre 100% du salaire pour certaines professions!).
 
@@ -96,6 +96,6 @@ Mais une fois ces inconnues satisfaites, chaque autre élément introduit une va
 Nous envisageons de calculer cet intervalle et afficher une barre de précision à l'utilisateur, en € ou en % du salaire. L'usager qui veut une estimation rapide du coût saura quand s'arrêter. Celui qui veut tout le détail ira peut-être jusqu'au bout.
 
 
-🗓 **L'édition collaborative des règles**.
+### 🗓 **L'édition collaborative des règles**.
 
-Voir la page concernée.
+Voir [la page concernée](https://github.com/laem/syso/wiki/%C3%89dition-du-code-source).
