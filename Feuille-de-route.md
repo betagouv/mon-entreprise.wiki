@@ -11,7 +11,20 @@ L'objectif est évidemment de l'étendre, et ça tombe bien : la syntaxe des rè
 
 🗓 **Une base documentaire explorable**.
 
-Le fait que nos règles sont simplement de la donnée (dit autrement, un code déclaratif plutôt qu'impératif; ou encore, une description de ce que l'on veut plutôt que des étapes pour y arriver) permettra aussi une meilleure exploration du domaine :  
+Nos règles sont de la donnée (stockées dans le format YAML, sympa pour les humains et toujours lisible par un programme). Dit autrement, nos règles sont un code déclaratif plutôt qu'impératif, ou encore, une description de ce que l'on veut plutôt que des étapes pour y arriver. 
+
+> Un exemple s'impose (il est simplifié). Au lieu d'écrire : `cotisation maladie: assiette salarié * (13 / 100)`, nous disons : 
+```yaml
+cotisation maladie:
+  multiplication: 
+    assiette: assiette salarié
+    taux: 13%
+    # on ajoutera ici facilement un plafond par exemple
+```
+
+Cette syntaxe n'est certes pas vraiment plus lisible pour des exemples si simples, mais l'est au contraire pour des éléments législatifs plus complexes (c'est à dire presque tous) et constitue même un garde-fou à la multiplication des variables intermédiaires et du code exécutable mais illisible.  
+
+Le moteur transforme cette description en opération pour les calculs, et peut ensuite utiliser cette notion d'assiette, de taux, de plafond pour d'autres usages. Cela permettra notamment à l'utilisateur d'explorer d'une façon nouvelle le domaine législatif :  
 
 > je veux toutes les règles spécifiques au régime d'Alsace-Moselle, j'y ajoute la contrainte régime agricol; je demande toutes les indemnités, ou toutes les cotisations dues par le salarié dans la branche santé de la sécurité sociale; je cherche toutes les cotisations qui sont des barèmes (ex. AGIRC).
 
