@@ -31,7 +31,17 @@ Ce site présente une première version de cette syntaxe. Voir la dernière [not
 X = Créateurs de formulaire
 -------------------------------
 
-Comparer avec G6K développé par [service-public.fr](http://service-public.fr/)
+### G6K
+
+G6K : Générateur de simulateurs de calcul utilisé par [service-public.fr](http://service-public.fr/).
+
+Outil utilisé par la DILA pour générer plusieurs de ses simulateurs, dont carte grise et gratification minimale d'un stagiaire.
+
+Son originalité réside dans le fait qu'il permet de créer des simulateurs dans une interface graphique, c'est-à-dire sans coder (enfin presque). Il permet de charger ou d'utiliser des APIs ou bases de données (voir un tableur), de définir les variables du système, d'éditer graphiquement des requêtes sur ces données en fonction des variables, puis les écrans et champs (saisie ou résultat), et finalement de définir des règles de calcul.
+
+La grosse différence est dans l'objectif : le but de G6K est de créer des formulaires sur des sujets différents, mais pas de constituer une grande base de règles (base documentaire lisible et calculable) d'un domaine législatif (comme les cotisations sociales).
+
+La grosse différence de méthode est que les formulaires sont à renseigner entièrement à la main : on construit l'UI champ par champ, étape par étape. Ici à l'inverse, le formulaire est construit automatiquement à partir des règles législatives.
 
 Comparer avec l'outil Ruby de GDS.
 
