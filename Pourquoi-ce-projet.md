@@ -37,7 +37,7 @@ G6K : Générateur de simulateurs de calcul utilisé par [service-public.fr](htt
 
 Outil utilisé par la DILA pour générer plusieurs de ses simulateurs, dont carte grise et gratification minimale d'un stagiaire.
 
-Son originalité réside dans le fait qu'il permet de créer des simulateurs dans une interface graphique, c'est-à-dire sans coder (enfin presque). Il permet de charger ou d'utiliser des APIs ou bases de données (voir un tableur), de définir les variables du système, d'éditer graphiquement des requêtes sur ces données en fonction des variables, puis les écrans et champs (saisie ou résultat), et finalement de définir des règles de calcul.
+Sa valeur réside dans le fait qu'il permet de créer des simulateurs dans une interface graphique, c'est-à-dire sans coder (enfin presque). Il permet de charger ou d'utiliser des APIs ou bases de données (voir un tableur), de définir les variables du système, d'éditer graphiquement des requêtes sur ces données en fonction des variables, puis les écrans et champs (saisie ou résultat), et finalement de définir des règles de calcul.
 
 La grosse différence est dans l'objectif : le but de G6K est de créer des formulaires sur des sujets différents, mais pas de constituer une grande base de règles (base documentaire lisible et calculable) d'un domaine législatif (comme les cotisations sociales).
 
