@@ -32,9 +32,11 @@ Dans le navigateur, la navigation sera possible d'une règle à l'autre, et les 
 
 ### 🗓 **Compléter le jeu de mécanismes**.
 
-On entend souvent dire que l'imagination du législateur est infinie, et produit donc des règles d'une complexité incroyable. A première vue, c'est en effet inquiétant mais en réalité, le nombre des mécanismes utilisés est relativement limité. D'ailleurs, dès qu'un mécanisme nouveau est inventé, il est très courant que ce modèle soit recyclé rapidement après (ex. la prime pour un 1er salarié, très similaire à la prime pour l'embauche en TPE-PME).
+On entend souvent dire que l'imagination du législateur est infinie, et produit donc des règles d'une complexité incroyable. A première vue, c'est en effet inquiétant mais en réalité, le nombre des mécanismes utilisés est relativement limité. 
 
-On se rend vite compte (c'est finalement la thèse qui assure le réalisme de ce projet) qu'à un domaine législatif est associé un certain nombre de mécanismes relativement simples, qui sont collés avec des mécanismes logique de base (ex. fonction maximum, `et` et `ou` logiques, [`switch`](https://fr.wikipedia.org/wiki/Switch_(instruction))...) pour calculer des obligations ou des droits. 
+> D'ailleurs, dès qu'un mécanisme nouveau est inventé, il est très courant que ce modèle soit recyclé rapidement après (ex. la prime pour un 1er salarié, très similaire à la prime pour l'embauche en TPE-PME).
+
+On se rend vite compte (c'est finalement la thèse qui assure le réalisme de ce projet) qu'à un domaine législatif est associé un certain nombre de mécanismes relativement simples, qui sont de façon répétitive collés avec des mécanismes logiques de base (ex. fonction maximum, `et` et `ou` logiques, [`switch`](https://fr.wikipedia.org/wiki/Switch_(instruction))...) pour calculer des obligations ou des droits. 
 
 
 La tâche s'apparente non pas à ça : 
@@ -63,12 +65,13 @@ Pour prendre en compte toutes les cotisations du droit commun sur les salariés 
 - barèmes en taux marginaux
 - plafonnement de l'assiette d'une multiplication
 - mécanisme de composantes : beaucoup de cotisations sont dues par le salarié et par l'employeur. Plutôt que d'en déclarer deux identiques au taux prêt, nous permettront la spécialisation par composantes.
+- mécanisme de complétion d'une règle : si cette règle-là vaut < 60€ dans telles conditions, alors celle-ci va l'amener à 60€.
 - test d'inclusion [variable ⊂ liste de valeurs]
 
 Évidemment, les règles des aides aux entreprise requerront d'autres mécanismes encore :
 
 - annulation d'autres obligations [liste de variables cibles]
-
+...
 
 ### 🗓 **Un meilleur système d'entité**.
 
