@@ -5,9 +5,9 @@ Fonctionnalités à venir...
 
 ### 🗓 **Étoffer la base de règles**.
 
-Aujourd'hui, seuls les 4 cotisations/indemnités spécifiques au CDD (et la vingtaine de variables intermédiaires associées) peuplent la base de règles. 
+Aujourd'hui, seules les 4 cotisations/indemnités spécifiques au CDD (et la vingtaine de variables intermédiaires associées) peuplent la base de règles. 
 
-L'objectif est évidemment de l'étendre, et ça tombe bien : la syntaxe des règles a été mise en pratique sur le cas restreint du CDD, mais conçue pour satisfaire le cas beaucoup plus large des cotisations, taxes, réductions et aides du simulateur de coût d'embauche. Elles sont donc présentes dans le dépôt, mais brouillonnes, inexactes ou pas à jour.  Reste donc à les reprendre une à une 😁...
+L'objectif est évidemment de l'étendre, et ça tombe bien : la syntaxe des règles a été mise en pratique sur le cas restreint du CDD, mais conçue pour satisfaire le cas beaucoup plus large des cotisations, taxes, réductions et aides du simulateur de coût d'embauche. Elles sont donc présentes à 80% dans le dépôt, mais brouillonnes, inexactes ou en cours de spécification. Reste donc à les reprendre à les intégrer et tester 😁...
 
 ### 🗓 **Une base documentaire explorable**.
 
@@ -22,27 +22,27 @@ cotisation maladie:
     # on ajoutera ici facilement un plafond par exemple
 ```
 
-Cette syntaxe n'est certes pas vraiment plus lisible pour des exemples si simples, mais l'est au contraire pour des éléments législatifs plus complexes (c'est à dire presque tous) et constitue même un garde-fou à la multiplication des variables intermédiaires et du code exécutable mais illisible.  
+Cette syntaxe n'est certes pas vraiment plus lisible pour des exemples si simples, mais l'est au contraire pour des éléments législatifs plus complexes (c'est à dire presque tous) et constitue surtout un garde-fou au code exécutable mais illisible, un exemple courant étant la prolifération des variables intermédiaires incompréhensibles par le développeur suivant.
 
-Le moteur transforme cette description en opération pour les calculs, et peut ensuite utiliser cette notion d'assiette, de taux, de plafond pour d'autres usages. Cela permettra notamment à l'utilisateur d'explorer d'une façon nouvelle le domaine législatif :  
+Le moteur transforme cette description en opérations pour les calculs, et peut ensuite utiliser cette notion d'assiette, de taux, de plafond pour d'autres usages. Cela permettra notamment à l'utilisateur d'explorer d'une façon nouvelle le domaine législatif :  
 
-> je veux toutes les règles spécifiques au régime d'Alsace-Moselle, j'y ajoute la contrainte régime agricol; je demande toutes les indemnités, ou toutes les cotisations dues par le salarié dans la branche santé de la sécurité sociale; je cherche toutes les cotisations qui sont des barèmes (ex. AGIRC).
+> je veux toutes les règles spécifiques au régime d'Alsace-Moselle, j'y ajoute la contrainte régime agricole; je demande toutes les indemnités, ou toutes les cotisations dues par le salarié dans la branche santé de la sécurité sociale; je cherche toutes les cotisations qui sont des barèmes (ex. la retraite complémentaire ARCCO).
 
-Dans le navigateur, la navigation sera possible d'une règle à l'autre, et les mécanismes utilisés pour construire les règles seront explicités. 
+Sur le Web, la navigation sera possible d'une règle à l'autre, et les mécanismes utilisés pour construire les règles seront documentés. 
 
 ### 🗓 **Compléter le jeu de mécanismes**.
 
-On entend souvent dire que l'imagination du législateur est infinie, et produit donc des règles d'une complexité incroyable. A première vue, c'est en effet inquiétant mais en réalité, le nombre des mécanismes utilisés est relativement limité. 
+On entend souvent dire que l'imagination du législateur est infinie, et produit donc des règles d'une complexité incroyable. A première vue, c'est en effet inquiétant mais en réalité, le nombre de mécanismes utilisés est relativement limité. 
 
 > D'ailleurs, dès qu'un mécanisme nouveau est inventé, il est très courant que ce modèle soit recyclé rapidement après (ex. la prime pour un 1er salarié, très similaire à la prime pour l'embauche en TPE-PME).
 
-On se rend vite compte (c'est finalement la thèse qui assure le réalisme de ce projet) qu'à un domaine législatif est associé un certain nombre de mécanismes relativement simples, qui sont de façon répétitive collés avec des mécanismes logiques de base (ex. fonction maximum, `et` et `ou` logiques, [`switch`](https://fr.wikipedia.org/wiki/Switch_(instruction))...) pour calculer des obligations ou des droits. 
+On se rend vite compte (c'est finalement la thèse qui assure le réalisme de ce projet) qu'à un domaine législatif est associé un certain nombre de mécanismes relativement simples, qui sont de façon répétitive assemblés avec des mécanismes logiques de base (ex. fonction maximum, `et` et `ou` logiques, [`switch`](https://fr.wikipedia.org/wiki/Switch_(instruction))...) pour calculer des obligations ou des droits. 
 
 
-La tâche s'apparente non pas à ça : 
+La tâche s'apparente non pas à ça (langage de programmation complet): 
 ![](https://www.tuxboard.com/photos/2014/08/chateau-de-sable-petites-briques.jpg)
 
-Mais plutôt à ceci : 
+Mais plutôt à ceci (jeu de mécanismes limités): 
 
 ![](https://s-media-cache-ak0.pinimg.com/736x/97/9f/51/979f51717385d32fdc686506d7474529.jpg)
 
@@ -71,15 +71,16 @@ Pour prendre en compte toutes les cotisations du droit commun sur les salariés 
 Évidemment, les règles des aides aux entreprise requerront d'autres mécanismes encore :
 
 - annulation d'autres obligations [liste de variables cibles]
-...
+
+Et ainsi de suite... Le rôle des développeurs sera alors d'ajouter et d'optimiser les mécanismes... plutôt que de passer des heures sur légifrance.
 
 ### 🗓 **Un meilleur système d'entité**.
 
 Le simulateur de coût d'embauche est aujourd'hui limité par la simplification "un salarié - une entreprise - un établissement".
 
-Or, le taux AT/MP est attaché à un établissement; la taxe sur les salaires se calcule sur une entreprise (car il y a des abattements).
+Or, le taux AT/MP est attaché à un établissement; la taxe sur les salaires se calcule en réalité sur une entreprise, car il y a des abattements.
 
-Un bon système d'entités permet aussi de rendre le formulaire plus intuitif, et réutilisable par exemple pour simuler plusieurs contrats de travail.
+Un bon système d'entités permet aussi de rendre le formulaire plus intuitif (permettant , et réutilisable par exemple pour simuler plusieurs contrats de travail.
 
 
 ### 🗓 **Une flexibilité sur les périodes**.
@@ -103,4 +104,4 @@ Nous envisageons de calculer cet intervalle et afficher une barre de précision 
 
 ### 🗓 **L'édition collaborative des règles**.
 
-Voir [la page concernée](https://github.com/laem/syso/wiki/%C3%89dition-du-code-source).
+Voir [la page concernée (brouillon)](https://github.com/laem/syso/wiki/%C3%89dition-du-code-source).
