@@ -12,8 +12,9 @@ OpenFisca est bâti comme le sont beaucoup de serveurs : du code métier (ex. co
 Le code métier, comme le moteur d'exécution, est écrit en Python, langage très commun, et en Numpy **. Ces choix historiques entraînent trois limitations importantes :
 
 - les règles (le code représentant la législation) ne sont pas réutilisables en dehors d'OpenFisca (il est très spécifique et surtout difficile à _parser_)
+- en conséquence, le moteur est destiné (et limité) à fournir des résultats purement numériques.
 - il faut être développeur pour lire ou modifier ces règles, et se former au calcul vectoriel
-- le moteur est destiné (et limité) à fournir des résultats purement numériques.
+
 
 Le développement de toute une gamme d'applications est fortement compliqué par ces limitations. Un simulateur Web devra lui-même connaître la liste des lignes d'une fiche de paie pour en afficher les valeurs numériques; on ne peut construire une vue pédagogique dans le navigateur qui explique les calculs; le code métier est ouvert (disponible en ligne) mais très complexe; les outils d'exploration de la législation sont très coûteux à construire et maintenir; etc.
 
