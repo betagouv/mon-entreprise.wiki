@@ -32,7 +32,9 @@ Dans le navigateur, la navigation sera possible d'une règle à l'autre, et les 
 
 ### 🗓 **Compléter le jeu de mécanismes**.
 
-On entend souvent dire que l'imagination du législateur est infinie, et produit donc des règles d'une complexité impressionnante. A première vue, c'est terrifiant, mais en réalité, le nombre de mécanismes utilisés est relativement limité, en tout cas sur le domaine des prélèvements sur le salaire.
+On entend souvent dire que l'imagination du législateur est infinie, et produit donc des règles d'une complexité incroyable. A première vue, c'est en effet inquiétant mais en réalité, le nombre des mécanismes utilisés est relativement limité. D'ailleurs, dès qu'un mécanisme nouveau est inventé, il est très courant que ce modèle soit recyclé rapidement après (ex. la prime pour un 1er salarié, très similaire à la prime pour l'embauche en TPE-PME).
+
+On se rend vite compte (c'est finalement la thèse qui assure le réalisme de ce projet) qu'à un domaine législatif est associé un certain nombre de mécanismes relativement simples, qui sont collés avec des mécanismes logique de base (ex. fonction maximum, `et` et `ou` logiques, [`switch`](https://fr.wikipedia.org/wiki/Switch_(instruction))...) pour calculer des obligations ou des droits. 
 
 
 La tâche s'apparente non pas à ça : 
