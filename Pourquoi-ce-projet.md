@@ -31,7 +31,7 @@ Ce site présente une première version de cette syntaxe. Voir la dernière [not
 > (***) Il est aujourd'hui beaucoup trop coûteux, voir tout simplement impossible, d'écrire un programme qui analyse une base de règles impératives et la transforme en quelque chose de plus lisible. A l'inverse, il est tout à fait envisageable de le faire si les règles sont des fichiers de donnée (il suffit de reprendre le moteur qui les exploite actuellement) !
 
 
-X = Créateurs de formulaire
+X = Créateurs de simulateurs
 -------------------------------
 
 ### G6K
@@ -43,14 +43,22 @@ G6K : Générateur de simulateurs de calcul utilisé par [service-public.fr](htt
 
 Outil utilisé par la DILA pour générer plusieurs de ses simulateurs, dont carte grise et gratification minimale d'un stagiaire.
 
-Sa valeur réside dans le fait qu'il permet de créer des simulateurs dans une interface graphique, c'est-à-dire sans coder (enfin presque). Il permet de charger ou d'utiliser des APIs ou bases de données (voir un tableur), de définir les variables du système, d'éditer graphiquement des requêtes sur ces données en fonction des variables, puis les écrans et champs (saisie ou résultat), et finalement de définir des règles de calcul.
+Sa valeur réside dans le fait qu'il permet de créer des simulateurs dans une interface graphique, c'est-à-dire sans coder (enfin presque, une formation est nécessaire), ce qui le rend très intéressant pour un certain nombre de services. Il permet de charger ou d'utiliser des APIs ou bases de données (voir un tableur), de définir les variables du système, d'éditer graphiquement des requêtes sur ces données en fonction des variables, puis les écrans et champs de l'interface (saisie ou résultat), et finalement de définir des règles de calcul.
 
 La grosse différence est dans l'objectif : le but de G6K est de créer des formulaires sur des sujets différents, mais pas de constituer une grande base de règles (base documentaire lisible et calculable) d'un domaine législatif (comme les cotisations sociales).
 
 La grosse différence de méthode est que les formulaires sont à renseigner entièrement à la main : on construit l'UI champ par champ, étape par étape. Ici à l'inverse, le formulaire est construit automatiquement à partir des règles législatives.
 
-Comparer avec l'outil Ruby de GDS.
+Les règles de G6K sont aujourd'hui éditables directement sur le Web ! Par contre, on ne peut pour l'instant les écrire et les modifier comme une base de code source. 
 
-Comparer avec TypeForm ?
 
-Comparer avec TPS ?
+X = Créateurs de formulaires
+-------------------------------
+
+Ces outils se concentre davantage sur le recueil de données : leur capacité de faire des calculs est limitée ou absente.  
+
+- l'outil de GDS : un DSL Ruby qui produit des formulaires (je ne retrouve pas le lien !).
+
+- TypeForm ?
+
+- TPS ?
