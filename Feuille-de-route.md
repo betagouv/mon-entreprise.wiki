@@ -3,6 +3,8 @@ Fonctionnalités à venir...
 
 > Lisez au préalable la description de la dernière [note de version](https://github.com/laem/syso/releases/tag/v0.1-cdd-alpha) pour savoir où on en est.
 
+> Sur [cette page](https://github.com/laem/syso/wiki/Pourquoi-ce-projet), nous expliquons les différences d'objectif avec notamment OpenFisca.
+
 ### 🗓 **Étoffer la base de règles**.
 
 Aujourd'hui, seules les 4 cotisations/indemnités spécifiques au CDD (et la vingtaine de variables intermédiaires associées) peuplent la base de règles. 
@@ -106,4 +108,3 @@ Nous envisageons de calculer cet intervalle et afficher une barre de précision 
 
 Voir [la page concernée (brouillon)](https://github.com/laem/syso/wiki/%C3%89dition-du-code-source).
 
-> Sur [cette page](https://github.com/laem/syso/wiki/Pourquoi-ce-projet), nous expliquons les différences d'objectif avec notamment OpenFisca.
