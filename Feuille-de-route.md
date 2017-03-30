@@ -105,3 +105,5 @@ Nous envisageons de calculer cet intervalle et afficher une barre de précision 
 ### 🗓 **L'édition collaborative des règles**.
 
 Voir [la page concernée (brouillon)](https://github.com/laem/syso/wiki/%C3%89dition-du-code-source).
+
+> Sur [cette page](https://github.com/laem/syso/wiki/Pourquoi-ce-projet), nous expliquons les différences d'objectif avec notamment OpenFisca.
