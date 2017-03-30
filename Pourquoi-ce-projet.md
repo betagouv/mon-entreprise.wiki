@@ -38,8 +38,8 @@ X = Créateurs de formulaire
 
 G6K : Générateur de simulateurs de calcul utilisé par [service-public.fr](http://service-public.fr/).
 
-Code ouvert : https://github.com/eureka2/G6K
-Code généré de plusieurs formulaires de Service-public.fr : https://gitlab.com/pidila/sp-simulateurs-data/tree/master
+- Code du générateur : https://github.com/eureka2/G6K
+- Code généré de plusieurs formulaires de Service-public.fr : https://gitlab.com/pidila/sp-simulateurs-data/tree/master
 
 Outil utilisé par la DILA pour générer plusieurs de ses simulateurs, dont carte grise et gratification minimale d'un stagiaire.
 
