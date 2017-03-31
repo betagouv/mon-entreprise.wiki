@@ -10,7 +10,8 @@ Fonctionnalités à venir...
 Aujourd'hui, seules les 4 cotisations/indemnités spécifiques au CDD (et la vingtaine de variables intermédiaires associées) peuplent la base de règles. 
 
 L'objectif est évidemment de l'étendre, et ça tombe bien : la syntaxe des règles a été mise en pratique sur le cas restreint du CDD, mais conçue pour satisfaire le cas beaucoup plus large des cotisations, taxes, réductions et aides du simulateur de coût d'embauche. Elles sont donc présentes à 80% dans le dépôt, mais brouillonnes, inexactes ou en cours de spécification. Reste donc à les reprendre, à les intégrer et à les tester 😁...
-Si ça vous intéresse, l'essentiel des cotisations est [sur ce dépôt](https://github.com/laem/syso/tree/master/r%C3%A8gles/r%C3%A9mun%C3%A9ration-travail/cotisations). 
+
+> Si ça vous intéresse, l'essentiel des cotisations est [sur ce dépôt](https://github.com/laem/syso/tree/master/r%C3%A8gles/r%C3%A9mun%C3%A9ration-travail/cotisations). 
 
 ### 🗓 **Une base documentaire explorable**.
 
