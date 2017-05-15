@@ -310,7 +310,9 @@ Le code suivant expose l'implémentation du mécanisme barème. C'est une versio
 
 Et bien sûr, le code qui suit n'est lui non plus pas trivial : ce projet impose deux contraintes au développeur de mécanismes : 
 
-- 
+- il faut produire une représentation HTML (en JSX) pour pouvoir expliquer le calcul dans le navigateur
+- gérer les variables inconnues : une multiplication des deux valeurs `67.34` et `null` doit renvoyer `null` : la multiplication devient `en attente de réponses` si l'une de ses composantes l'est (sauf si cette composante est court-circuitée : dans cette expression, `var1 = varA=false && varB=null`, la valeur de `var1` est connue et vaut `false` : varB est inconnue mais a été court-circuitée
+
 
 
 ```js
@@ -318,60 +320,7 @@ Et bien sûr, le code qui suit n'est lui non plus pas trivial : ce projet impose
 if (k === 'barème') {
   // Sous entendu : barème en taux marginaux.
   // A étendre (avec une propriété type ?) quand les règles en contiendront d'autres.
-  if (v.composantes) { //mécanisme de composantes. Voir known-mecanisms.md/composantes
-    let
-      baremeProps = R.dissoc('composantes')(v),
-      composantes = v.composantes.map(c =>
-        ({
-          ... reTreat(
-            {
-              barème: {
-                ... baremeProps,
-                ... R.dissoc('attributs')(c)
-              }
-            }
-          ),
-          composante: c.nom ? {nom: c.nom} : c.attributs
-        })
-      ),
-      nodeValue = anyNull(composantes) ? null
-        : R.reduce(R.add, 0, composantes.map(val))
-
-    return {
-      nodeValue,
-      category: 'mecanism',
-      name: 'composantes',
-      type: 'numeric',
-      explanation: composantes,
-      jsx: <Node
-        classes="mecanism composantes"
-        name="composantes"
-        value={nodeValue}
-        child={
-          <ul>
-            { composantes.map((c, i) =>
-              [<li className="composante" key={JSON.stringify(c.composante)}>
-                <ul className="composanteAttributes">
-                  {R.toPairs(c.composante).map(([k,v]) =>
-                    <li>
-                      <span>{k}: </span>
-                      <span>{v}</span>
-                    </li>
-                  )}
-                </ul>
-                <div className="content">
-                  {c.jsx}
-                </div>
-              </li>,
-              i < (composantes.length - 1) && <li className="composantesSymbol"><i className="fa fa-plus-circle" aria-hidden="true"></i></li>
-              ]
-              )
-            }
-          </ul>
-        }
-      />
-    }
-  }
+ 
 
   if (v['multiplicateur des tranches'] == null)
     throw "un barème nécessite pour l'instant une propriété 'multiplicateur des tranches'"
