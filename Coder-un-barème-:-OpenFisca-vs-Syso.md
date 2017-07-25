@@ -313,6 +313,7 @@ Et bien sûr, le code qui suit n'est lui non plus pas trivial : ce projet impose
 - il faut produire une représentation HTML (en JSX) pour pouvoir expliquer le calcul dans le navigateur
 - gérer les variables inconnues : une multiplication des deux valeurs `67.34` et `null` doit renvoyer `null` : la multiplication devient `en attente de réponses` si l'une de ses composantes l'est (sauf si cette composante est court-circuitée : dans cette expression, `var1 = varA=false && varB=null`, la valeur de `var1` est connue et vaut `false` : varB est inconnue mais a été court-circuitée
 
+Il sera bien sûr rendu plus propre et efficace. 
 
 
 ```js
@@ -400,3 +401,4 @@ if (k === 'barème') {
 
 ```
 
+Pour aller plus loin : [réfléxions au sujet de la contrainte vectorielle](https://news.ycombinator.com/item?id=14479166)
