@@ -8,3 +8,5 @@ Très intéressant, lire l'abstract. Extension d'un langage par les utilisateurs
 [Naturalizing a Programming Language via Interactive Learning](https://arxiv.org/abs/1704.06956)
 
 [Legislation as Logic Programs](https://www.researchgate.net/publication/225521105_Legislation_as_logic_programs)
+
+what-is-all-the-fuss-about-how-you-can-write-dsls-in-lisp ? [Petit article](https://www.wisdomandwonder.com/link/1524/what-is-all-the-fuss-about-how-you-can-write-dsls-in-lisp) qui justifie la direction prise ici. 
