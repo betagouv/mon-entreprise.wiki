@@ -121,7 +121,7 @@ Le moteur doit pour cela vérifier si motif H intervient dans un mécanisme de t
 
 ## Éclatement des variables et espaces de nom
 
-Rapprochons-nous encore de la réalité. La formule de `motif CDD` est en fait une imbrication de possibilités :
+Rapprochons de la réalité. La formule de `motif CDD` devrait en fait être une imbrication de possibilités :
 
 ```yaml
 motif CDD:
@@ -141,10 +141,11 @@ formule:
   non applicable si:
     une de ces conditions:
       - motif saisonnier
-      - motif contrat aidé # on cite une catégorie de motifs, mais qui est une variable utilisable en soi
+      - motif contrat aidé
 ```
-
-Alors on pourrait représenter la variable `motif CDD` ainsi :
+Comment alors écrire la définition de `motif CDD` ?
+ 
+Par exemple en *imbriquant* la définition des variables  # on cite une catégorie de motifs, mais qui est une variable utilisable en soi:
 
 ```yaml
 Variable: motif CDD
@@ -181,46 +182,151 @@ une possibilité parmi:
   - classique
   - contrat aidé
   - complément formation
-  - issue d'apprentissage
+  - issue apprentissage
 ```
 
-Et finalement, contrairement au mécanisme de `composantes` utilisé dans le corps des `Cotisations`, l'information factorisée n'est pas très conséquent : ce n'est que le chemin.
+Et finalement, l'information factorisée n'est pas très conséquente : ce n'est que le chemin.
 
-Une autre modélisation, que l'on retient, consiste donc à éclater les variables en utilisant un système d'**espace de nom**:
+Une autre modélisation, que l'on a retenu, consiste donc à éclater les variables en utilisant un système d'**espace de nom**:
 
 ```yaml
-Salariat . CDD . motif: classique
-# espace de nom : nom de la variable
+espace: Salariat . CDD . motif
+nom: classique
 formule:
   une possibilité:
     - remplacement
-    - accroissement d'activité
+    - accroissement activité
     - saisonnier
 ```
 
 ```yaml
-Salariat . CDD . motif : issue d'apprentissage
-description: |
-  A l'issue d'un contrat d'apprentissage, un contrat de travail à durée déterminée peut être conclu lorsque l'apprenti doit satisfaire aux obligations du service national dans un délai de moins d'un an après l'expiration du contrat d'apprentissage.
+espace: Salariat . CDD . motif
+nom:  issue apprentissage
+description: "A l'issue d'un contrat d'apprentissage, un contrat de travail à durée déterminée peut être conclu lorsque l'apprenti etc."
 ```
 
 
-On pourrait même définir l'espace de nom commun `Salariat . CDD . motif` en en-tête du fichier où est stocké la variable... mais cela nous rendrait trop dépendant du système de fichiers, qui deviendront superflus quand l'édition se fera dans une interface Web.
+On pourrait même définir l'espace de nom commun `Salariat . CDD . motif` en en-tête du fichier où est stocké la variable... mais cela nous rendrait trop dépendant du système de fichiers, et nous posera problème quand l'édition se fera dans directement sur le Web.
 
 Pour beaucoup de variables au nom spécifique, il n'est pas souhaitable d'utiliser des espaces de nom, pour ne pas alourdir le code.
 
-> Par exemple, on pourrait définir la variable CDD comme `activité . contrat salarié . CDD`. Mais CDD est un terme non ambigue dans le contexte français.
+> Détail: 
+> 
+> Par exemple, on pourrait définir la variable CDD comme `activité . contrat salarié . CDD`. Mais CDD est un terme non ambigu dans le contexte français.
 
 > À l'inverse, `motif` ou `effectif` sont trop spécifiques pour être laissés dans l'espace de nom global. Quand une variable contiendra `motif` dans son sous-espace de nom, c'est celle-ci qui sera utilisée plutôt que celle d'un autre espace, si elle existe.
 
-Pas de panique, une variable globale pourra quand même être rattachée à quelque chose ! Même si elle n'est pas définie dans un espace de noms, `CDD` sera quand même utilisée dans `contrat salarié` commune une des valeurs de `type de contrat` (ou mieux à l'avenir !). Le moteur se chargera de retrouver son attache.
+> Pas de panique, une variable globale pourra quand même être rattachée à quelque chose ! Même si elle n'est pas définie dans un espace de noms, `CDD` sera quand même utilisée dans `contrat salarié` commune une des valeurs de `type de contrat` (ou mieux à l'avenir !). Le moteur se chargera de retrouver son attache.
 
 
-Quand on créée par exemple la variable `CDD: motif`, donc la variable motif dans l'espace de nom CDD, et qu'on continue avec une variable `CDD . motif . classique` on fait deux choses :
-- si la variable `motif` a une propriété `valeur`, on créée un espace pour pour stocker la valeur de cette variable
-- on créée aussi un espace de nom associé à cette variable, qui va héberger des variables qui y sont liées et vont souvent intervenir dans la formule de la valeur de `motif`
+Quand on créée par exemple la variable `CDD: motif`, donc la variable motif dans l'espace de nom CDD, et qu'on continue avec une variable `CDD . motif . classique` on créée aussi un espace de nom associé à cette variable, qui va héberger des variables qui y sont liées.
 
->  la note "typer les variables" peut être lue à la suite de celle-ci.
+## Typer les variables
+
+> On atteint dans cette note un des bouts actuels de la réfléxion...
+
+Pour l'instant, on avait considéré seulement des versions simplifiées des variables :
+
+```yaml
+Variable: CIF CDD
+formule:
+  multiplication:
+    assiette: salaire brut
+    taux: 29%
+```
+
+Or il y a pas mal de variables du système qui se ressembleront, et donc partageront des propriétés en commun.  
+
+Par exemples les cotisations, qui sont des obligations de verser une fraction du salaire à des organismes de protection sociale.
+
+```yaml
+  espace: activité . contrat salarié
+  nom: AGIRC
+  description: AGIRC
+  références: article B-vingt-douze
+  dû par: salarié
+  branche: retraite
+  applicable si: Contrat . statut cadre
+  formule:
+    multiplication:
+      assiette: ...
+      taux: ...
+  # c'est un peu le bordel..
+```
+
+On peut remarquer que certaines des propriétés de cet objet sont relativement génériques, alors que d'autres dépendent directement du fait que notre objet est une cotisation. On pourrait la réécrire ainsi :
+
+```yaml
+  activité . contrat salarié : AGIRC
+  meta:
+    description: AGIRC
+    références: article B-vingt-douze
+  cotisation:
+    dû par: salarié
+    branche: retraite
+  valeur:
+    applicable si: Contrat . statut cadre
+    multiplication:
+      assiette: ...
+      taux: ...
+```
+
+Finalement ici, on _renseigne_ les données d'une entité de type `Cotisation`. Il faut noter que c'est similaire au moment où l'on a fourni une situation au système, en renseignant les données d'un `Salarié` (âge, expérience...) et de son `Contrat` (appelé pour l'instant `Salariat`, qui a un salaire, ...) qui le lie à son `Entreprise` (effectif, ...).
+
+Il faudra donc peut-être définir le _schéma_ de notre entité `Cotisation`. Pourquoi ne pas réutiliser ce que l'on a fait jusqu'à présent par exemple en définissant le schéma de `CDD . mofif` ?
+
+```yaml
+entité: cotisation
+
+# Ici on ajoute des propriétés à l'espace de nom `cotisation`.
+# Comme si on créait et peuplait un _record_ en Haskell/Ocaml, ou encore d'un type produit en maths.
+- cotisation: dû par
+  formule:
+    une possibilité:
+      - salarié
+      - entreprise
+    # Ici, ce serait l'équivalent des _variant types_ des ADTs d'Haskell/Ocaml, ou d'une type somme en maths.
+
+- cotisation . dû par: salarié
+  meta:
+    description: Les salariés ont l'obligation de verser des cotisations, mais c'est normalement l'employeur qui s'en charge.
+
+# ...
+
+- cotisation : branche
+  valeur:
+    une possibilité:
+      - maladie
+      - retraite
+      - ...
+
+```
+
+Il est très intéressant de noter qu'ici on définit le `schéma cotisation` pour pouvoir en faire des instance avec des données respectant ce schéma (cotisation.branche=maladie, etc.)... tout comme nous avons précédemment défini le `schéma contrat salarié` pour pouvoir par la suite en faire une instance avec des données (contrat salarié . type de contrat = CDD).
+
+<!-- TODO est-ce clair ? -->
+
+De la même façon que le schéma cotisation, on définirait le schéma de `meta`, qui ferait lui souvent appel à des types plus élémentaires, des _strings_ (chaines de caractères).
+
+Pour être parfait, le modèle définirait aussi le schéma de `valeur`.
+
+
+```yaml
+
+- valeur : applicable si
+  type: # mécanisme ou variable de type booléen
+
+
+- valeur : formule
+  type:
+    une possibilité: # mécanismes de type numérique
+      - multiplication
+      - barème
+      - ...
+
+```
+
+A ce stade, on atteinte des sacrés limites (exemple définir les propriétés requises d'une multiplication et les optionnelles). On aurait finalement besoin d'un langage de programmation complet (par exemple introduisant un certain polymorphisme : une cotisation et une indemnité partagent des propriété !), ce qui est un but non souhaitable pour le moment. `meta` et `valeur` peuvent dans un premier temps rester dynamiques (sans type bien défini) et typées par leur implémentation en Javascript dans le moteur, mais bien documentées.
 
 
 
