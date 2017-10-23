@@ -1,4 +1,4 @@
-Pour discuter du sujet, rendez-vous sur [cette issue](https://github.com/sgmap/syso/issues/113).
+Pour discuter librement du sujet qui est consolidé ici, rendez-vous sur [cette issue](https://github.com/sgmap/syso/issues/113).
 
 Dans le simulateur d'embauche, nous traitons les cotisations sociales, taxes, impôts, aides, réductions qui impactent la somme à payer mensuellement par l'entreprise pour embaucher et celle que le salarié touchera sur son compte bancaire. 
 
