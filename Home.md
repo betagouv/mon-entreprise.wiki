@@ -1,6 +1,6 @@
 Bienvenue ! 
 
-Pour comprende les objectifs de ce projet, vous pourrez prochainement *lire un article de blog*. 
+Pour comprendre les objectifs de ce projet, vous pourrez prochainement *lire un article de blog*. 
 
 En attendant, lisez l'[introduction](https://github.com/sgmap/syso/wiki/Introduction). 
 
