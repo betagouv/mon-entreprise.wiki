@@ -2,7 +2,7 @@ Bienvenue !
 
 Pour comprende les objectifs de ce projet, vous pourrez prochainement *lire un article de blog*. 
 
-En attendant, vous pouvez lire l'[introduction rapide (README)](https://github.com/sgmap/syso/blob/master/README.md). 
+En attendant, lisez l'[introduction](https://github.com/sgmap/syso/wiki/Introduction). 
 
 Pour suivre l'avancement du projet, les *[milestones](https://github.com/sgmap/syso/milestones)* marquent les étapes importantes en regroupant des *issues*, qui sont chacune une sujet à implémenter ou qui mérite réflexion (retours d'erreurs notamment). 
 
