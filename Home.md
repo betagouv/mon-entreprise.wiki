@@ -4,7 +4,7 @@ Pour comprende les objectifs de ce projet, vous pourrez prochainement *lire un a
 
 En attendant, vous pouvez lire l'[introduction rapide (README)](https://github.com/sgmap/syso/blob/master/README.md). 
 
-Pour suivre l'avancement du projejt, les *[milestones](https://github.com/sgmap/syso/milestones)* marquent les étapes importantes en regroupant des *issues*, qui sont chacune une sujet à implémenter ou qui mérite réflexion (retours d'erreurs notamment). 
+Pour suivre l'avancement du projet, les *[milestones](https://github.com/sgmap/syso/milestones)* marquent les étapes importantes en regroupant des *issues*, qui sont chacune une sujet à implémenter ou qui mérite réflexion (retours d'erreurs notamment). 
 
 Cette [suite d'épisodes](https://github.com/sgmap/syso/wiki/Notes-sur-la-construction-du-langage) vous fera rentrer en douceur dans la construction de notre langage de support des cotisations et taxes. 
 
