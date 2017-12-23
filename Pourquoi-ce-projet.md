@@ -13,7 +13,7 @@ Le code métier, comme le moteur d'exécution, est écrit en Python, langage tr�
 
 - les règles (le code représentant la législation) ne sont pas réutilisables en dehors d'OpenFisca (il est très spécifique et surtout difficile à _parser_)
 - en conséquence, le moteur est destiné (et limité) à fournir des résultats purement numériques.
-- il faut être développeur expérimenté, habitué au calcul vectoriel imposé par Numpy, pour lire ou modifier ces règles
+- il faut être développeur expérimenté, habitué au calcul vectoriel imposé par Numpy, pour lire ou modifier ces règles. En bref, l'outil fait des calculs bien plus rapides, mais les règles et le moteur sont bien plus complexes. 
 
 
 Le développement de toute une gamme d'applications est fortement compliqué par ces limitations. Un simulateur Web devra recopier la liste des lignes d'une fiche de paie, pourtant présente dans le moteur, pour en afficher les valeurs numériques; on ne peut construire une vue pédagogique dans le navigateur qui explique les calculs; le code métier est ouvert (disponible en ligne) mais très complexe, même pour un développeur; les outils d'exploration de la législation sont très coûteux à construire et maintenir; etc.
