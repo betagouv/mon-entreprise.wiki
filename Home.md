@@ -4,9 +4,11 @@ Pour comprendre les objectifs de ce projet, vous pourrez prochainement *lire un 
 
 En attendant, lisez l'[introduction](https://github.com/sgmap/syso/wiki/Introduction). 
 
-Pour suivre l'avancement du projet, les *[milestones](https://github.com/sgmap/syso/milestones)* marquent les étapes importantes en regroupant des *issues*, qui sont chacune une sujet à implémenter ou qui mérite réflexion (retours d'erreurs notamment). 
+Pour suivre l'avancement du projet, les *[milestones](https://github.com/sgmap/syso/milestones)* marquent en général les étapes importantes en regroupant des *issues*, qui sont chacune une sujet à implémenter ou qui mérite réflexion (retours d'erreurs notamment). 
 
-Cette [suite d'épisodes](https://github.com/sgmap/syso/wiki/Notes-sur-la-construction-du-langage) vous fera rentrer en douceur dans la construction de notre langage de support des cotisations et taxes. 
+Cette [suite d'épisodes](https://github.com/sgmap/syso/wiki/Notes-sur-la-construction-du-langage) vous fera rentrer en douceur dans la construction de notre langage de support des cotisations et taxes.
+
+Le principe de base est d'écrire la législation comme un ensemble de variables. Ces variables utilisent ce que l'on appelle des [mécanismes](https://github.com/betagouv/syso/wiki/M%C3%A9canismes) pour déclencher des calculs. 
 
 > Elle  donne un bon aperçu de toutes les questions qu'on peut se poser et les choix que l'on peut faire. 
 
