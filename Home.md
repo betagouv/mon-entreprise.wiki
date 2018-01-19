@@ -8,7 +8,7 @@ Pour suivre l'avancement du projet, les *[milestones](https://github.com/sgmap/s
 
 Cette [suite d'épisodes](https://github.com/sgmap/syso/wiki/Notes-sur-la-construction-du-langage) vous fera rentrer en douceur dans la construction de notre langage de support des cotisations et taxes.
 
-Le principe de base est d'écrire la législation comme un ensemble de variables. Ces variables utilisent ce que l'on appelle des [mécanismes](https://github.com/betagouv/syso/wiki/M%C3%A9canismes) pour déclencher des calculs. 
+Le principe de base est d'écrire la législation comme un ensemble de variables. Ces variables utilisent ce que l'on appelle des mécanismes pour déclencher des calculs. 
 
 La [note](https://github.com/sgmap/syso/releases/tag/v0.1-cdd-alpha) publiée à l'occasion de la version alpha en avril 2017 (simulation du surcoût CDD à l'embauche) explique et illustre ce que fait cette version aujourd'hui [disponible en ligne](https://embauche.beta.gouv.fr/simu/surco%C3%BBt-CDD) et en constante évolution.  
 
