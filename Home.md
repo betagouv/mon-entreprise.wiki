@@ -10,8 +10,6 @@ Cette [suite d'épisodes](https://github.com/sgmap/syso/wiki/Notes-sur-la-constr
 
 Le principe de base est d'écrire la législation comme un ensemble de variables. Ces variables utilisent ce que l'on appelle des [mécanismes](https://github.com/betagouv/syso/wiki/M%C3%A9canismes) pour déclencher des calculs. 
 
-> Elle  donne un bon aperçu de toutes les questions qu'on peut se poser et les choix que l'on peut faire. 
-
 La [note](https://github.com/sgmap/syso/releases/tag/v0.1-cdd-alpha) publiée à l'occasion de la version alpha en avril 2017 (simulation du surcoût CDD à l'embauche) explique et illustre ce que fait cette version aujourd'hui [disponible en ligne](https://embauche.beta.gouv.fr/simu/surco%C3%BBt-CDD) et en constante évolution.  
 
 
