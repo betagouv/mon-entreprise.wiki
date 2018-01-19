@@ -12,5 +12,8 @@ http://adit.io/posts/2013-04-17-functors,_applicatives,_and_monads_in_pictures.h
 
 - What is all the fuss about how you can write dsls in lisp ? [Petit article](https://www.wisdomandwonder.com/link/1524/what-is-all-the-fuss-about-how-you-can-write-dsls-in-lisp) qui justifie la direction prise ici. 
 
+- [Which research languages have a stronger typesystem than Haskell and why?](https://cs.stackexchange.com/questions/45383/which-research-languages-have-a-stronger-typesystem-than-haskell-and-why)
+
+
 - Pour s'ouvrir un peu. Évidemment, la discussion Hacker News complète l'article : [Six programming paradigms that will change how you think about coding
 ](http://www.ybrikman.com/writing/2014/04/09/six-programming-paradigms-that-will)
