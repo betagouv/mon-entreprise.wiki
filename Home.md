@@ -1,6 +1,6 @@
 Bienvenue ! 
 
-Pour comprendre les objectifs de ce projet, vous pourrez prochainement *lire un article de blog*. 
+Pour comprendre les objectifs de ce projet, vous pouvez lire [cet article](https://medium.com/@l4em/la-loi-ex%C3%A9cutable-657a1d7a8684).
 
 En attendant, lisez l'[introduction](https://github.com/sgmap/syso/wiki/Introduction). 
 
