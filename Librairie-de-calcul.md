@@ -26,6 +26,7 @@ L'objet `Syso` n'a qu'une fonction, `default`, qui prend en paramètres :
 }
 ```
 
+La valeur calculée de l'objectif n sera alors disponible au chemin `targets[n].nodeValue` de l'objet en retour de la fonction `default`.
 Pour comprendre quelles sont les variables disponibles, le plus simple est de consulter [la base de règles](https://embauche.beta.gouv.fr/règles) en ligne. 
 
 Toutes les informations n'y sont pas encore aujourd'hui (par exemple, les valeurs par défaut des variables). Tout est cependant disponible et assez facilement lisible dans la source, le gros fichier [base.yaml](https://github.com/betagouv/syso/blob/master/source/règles/base.yaml).
