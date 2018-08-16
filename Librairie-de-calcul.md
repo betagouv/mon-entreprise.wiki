@@ -35,4 +35,7 @@ A noter : toutes les variables ont des valeurs par défaut, sauf les salaires. L
 
 ## Exemple 
 [Exemple d'utilisation de la librairie pour tracer un graphique du coût d'embauche en fonction du salaire brut](https://codesandbox.io/s/1y12z02287)
+
 ![](https://user-images.githubusercontent.com/1177762/44211248-d363bd80-a168-11e8-8af2-3266470a32b7.jpg)
+
+> Essayez par exemple de changer l'entrée `brut de base` pour `net`. Les calculs seront alors plus lents, car une inversion numérique est nécessaires (on connait la formule de calcul du salaire net à partir du brut, mais pas l'inverse !).
