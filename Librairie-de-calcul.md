@@ -2,6 +2,8 @@ Nous mettons à disposition une librairie de calcul. C'est un export de la base 
 
 Cela permet par exemple de calculer le coût d'embauche en fonction du salaire brut sur une page Web sans dépendre d'un API ou d'un service externe, avec la fiabilité du simulateur officiel.
 
+:new: Mise à jour : la librairie est publiée sur NPM, et un exemple d'utilisation est disponible ici : https://runkit.com/com/3.
+
 ## Utilisation
 
 Pour l'instant, le développement de la librairie se fait sur la branche `lib`. Pour l'utiliser, ajoutez cette balise sur votre page Web : 
