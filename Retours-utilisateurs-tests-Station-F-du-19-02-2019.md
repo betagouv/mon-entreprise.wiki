@@ -21,7 +21,7 @@
 - Dans le cas d'une entreprise à plusieurs salarié, on ne devrait pas parler de 'CA' 
 - On ne voit pas qu'on peut affiner une simulation via les quicklink.    
 - Ajouter un lien vers simuler un salarié depuis la simulation dirigeant
-- La question avantage en nature ne devrait pas poper en premier, ou alors être moins ambigüe 
+- La question avantage en nature ne devrait pas poper en premier, ou alors être moins ambigüe (confondue avec ticket restau)
 - Les suggestions ne sont pas très visible sur mobile 
 - L'infobulle des questions ne devrait pas apparaitre au dessus de la question
 - La simulation n'est pas sauvegardée lorsqu'on revient sur la page (localstorage desactivé)
@@ -34,7 +34,7 @@
 - j'ai eu la question : "et ce statut juridique, je peux le changer facilement ?". Passer de EI à SAS pour s'associer ?
 - le bouton "comparer ces régimes" était vu comme étrange, car du même style que les boutons <- et -> en bas mais aligné à gauche, ça semble étrange, pas envie de cliquer.
 - sur les pages de création d'entreprise, gros intérêt à voir plus de détails sur la création en pratique : ça peut se faire dans le privé (400€) ou dans le public (200€), ça prend x semaines environ.
-
+- Sur embauche : la question de
 ### Checklists
 - L'affordance de la checklist est très faible. 2 zones cliquable qui aboutissent à des actions différentes, mais pas différenciées visuellement.
 - Lorsqu'on suit le lien pour connaître sa caisse de retraite, on a besoin de son IDCC. Il faudrait le préciser avant.
