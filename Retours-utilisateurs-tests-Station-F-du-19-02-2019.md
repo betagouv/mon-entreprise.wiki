@@ -71,7 +71,7 @@
 - j'ai eu 2 fois le retour sur la autoentrepreneur.urssaf.fr. Je pense que les problèmes découlent du fait que le site cumule nouvelle interface et anciennes briques.
 - le formulaire de création est très compliqué, pas traduit ni traductible automatiquement par Google
 
-# Profils
+# Testeurs
 ## WILOV
 - Entreprise "WILOV" de 3 associées, qui ne se rémunèrent pas
 - Secteur de l' "insure tech" (assurance en ligne)
@@ -87,7 +87,7 @@
 - A fait appel a un premier expert comptable "catastrophique", et "pas assez digital"
 - N'as pas eu de difficultés particulière à créer l'entreprise car ancienne Business Angel
 
-## Déroulement Test   
+### Déroulement Test   
 - Clique sur 'estimer les cotisations' (pas de test de création) :white_check_mark:
 - Clique sur 'retrouvermon entreprise', et retrouve l'entreprise avec succès  :white_check_mark:
 - Simulation DIRIGEANT 
