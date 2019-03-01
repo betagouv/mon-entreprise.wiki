@@ -2,7 +2,7 @@ Bienvenue !
 
 Pour comprendre les objectifs de ce projet, vous pouvez lire [cet article](https://medium.com/@l4em/la-loi-ex%C3%A9cutable-657a1d7a8684).
 
-En attendant, lisez l'[introduction](https://github.com/sgmap/syso/wiki/Introduction). 
+Il y a aussi une [introduction](https://github.com/sgmap/syso/wiki/Introduction). 
 
 Pour suivre l'avancement du projet, les *[milestones](https://github.com/sgmap/syso/milestones)* marquent en général les étapes importantes en regroupant des *issues*, qui sont chacune une sujet à implémenter ou qui mérite réflexion (retours d'erreurs notamment). 
 
