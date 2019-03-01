@@ -58,6 +58,7 @@
 - La possibilité de partager une simulation "sur slack"
 - La possibiltié de voir d'un seul coup les variables de la simulation et de les modifer pour voir leur effet (vue 'expert') 
 - Voir où l'on en est sur la situation qu'on a rempli. "Ma situation"
+- Les statuts de l économie sociale et solidaire sont absents : sas ayant la qualité ess, scic, scop, etc. De même pourquoi ne pas offrir le choix de l entrepreneuriat salarié = le choix de créer seul mais dans une structure collective comme par exemple la coopérative d activité et d emploi ? Retour du 13 Fév
 
 ## Points positifs : 
 - les utilisateur ont aimé la page de comparaison des régimes juridiques, c'est un travail inédit.
