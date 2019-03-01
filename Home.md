@@ -18,9 +18,9 @@ La [note](https://github.com/sgmap/syso/releases/tag/v0.1-cdd-alpha) publiée à
 
 D'autres produits similaires existent ! Leurs limitations, des objectifs ou des feuilles de route différents nous ont conduits ici. Quelques explications :
 
-[Pourquoi ce projet alors que X existe](https://github.com/laem/syso/wiki/Pourquoi-ce-projet)
+[Pourquoi ce projet alors que X existe](https://github.com/betagouv/syso/wiki/Pourquoi-ce-projet)
 
-[Coder un barème dans OpenFisca et dans syso](https://github.com/sgmap/syso/wiki/Coder-un-bar%C3%A8me-:-OpenFisca-vs-Syso)
+[Coder un barème dans OpenFisca et dans syso](https://github.com/betagouv/syso/wiki/Coder-un-bar%C3%A8me-:-OpenFisca-vs-Syso)
 
 ### Archive
 
