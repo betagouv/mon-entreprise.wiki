@@ -1,5 +1,3 @@
-# Qu'est-ce que c'est ?
-
 Les publicodes sont des algorithmes de calcul destinés à être publiés.
 
 Le framework du même nom permet alors de :
@@ -20,6 +18,32 @@ Ce framework propulse déjà 2 sites en production, [mon-entreprise.fr](https://
 
 # En pratique
 
-L'idéal d'un code qui génère automatiquement une documentation passe aujourd'hui par un compris : un code lisible écrit en français dans le format YAML, qui fait appel à des fonctions que l'on nomme mécanismes. Elles sont écrites en Javascript. 
+Cet idéal passe aujourd'hui par une étap de compris : un code lisible écrit en français dans le format YAML, qui fait appel à des fonctions que l'on nomme mécanismes écrites en Javascript. 
 
+Par exemple, pour un modèle de calcul fiscale, le code YAML ressemble à ça : 
+
+```
+- nom: assiette
+  format: €
+
+- nom: base variable
+  formule: 
+    variations: 
+      - si: région = 'terre du milieu'
+
+
+- nom: Taxe sur la fortune
+  formule:
+    barème:
+      assiette: assiette
+      multiplicateur: base variable
+      tranches:
+        - en-dessous de: 1
+          taux: 4.65%
+        - de: 1
+          à: 3
+          taux: 3%
+        - au-dessus de: 3
+          taux: 1%
+```
  
