@@ -1,4 +1,4 @@
-*`publicode` : algorithmes de calcul destiné à être publié.*
+*`publicode` : algorithme de calcul destiné à être publié.*
 
 Le framework du même nom permet alors de :
  
