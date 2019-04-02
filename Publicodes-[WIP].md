@@ -1,4 +1,4 @@
-Les publicodes sont des algorithmes de calcul destinés à être publiés.
+*`publicode` : algorithmes de calcul destiné à être publié.*
 
 Le framework du même nom permet alors de :
  
@@ -23,7 +23,6 @@ Cet idéal passe aujourd'hui par une étap de compris : un code lisible écrit e
 Par exemple, pour un modèle de calcul fiscal, le code YAML ressemble à ça : 
 
 ```
-
 - nom: revenu brut
   format: €
 
@@ -31,9 +30,9 @@ Par exemple, pour un modèle de calcul fiscal, le code YAML ressemble à ça :
   formule: 
     variations: 
       - si: région = 'mordor'
-				alors: 6%
+        alors: 6%
       - si: région = 'rohan'
-				alors: 3%
+        alors: 3%
 
 - nom: Taxe sur la fortune
   formule:
@@ -50,3 +49,70 @@ Par exemple, pour un modèle de calcul fiscal, le code YAML ressemble à ça :
           
 ```
  
+ On peut déjà noter plusieurs choses : 
+ 
+ ## Variables
+ 
+ On déclare une variable en ajoutant une entrée dans la liste. 
+ 
+ 
+ ```
+ - nom: un nom explicite
+ ```
+ 
+Contrairement à un langage de programmation classique, les variables peuvent contenir des espaces : entre nous, on ne dit pas "Quel est ton *revenuNet*" mais plutôt "Quel est ton *revenu net*". Rappelez-vous : le but est de publier ce code.
+
+## Espaces de noms
+
+Quand le modèle se complexifie, on se retrouve vite avec deux variables ayant le même nom, par exemple deux assiettes différentes. On les rattache alors à d'autres variables, qui peuvent avoir un contenu ou être vides, servant alors simplement d'espace de nom. Dans l'espace de nom, les variables sont séparées d'un point entouré d'espaces : ` . `.
+
+```
+- espace: auto entrepreneur . impôt sur le revenu
+  nom: taux
+
+- espace: auto entrepreneur . cotisations sociales
+  nom: taux
+```
+
+ ## Attributs, mécanismes ou expressions ?
+ 
+ Dans la syntaxe, l'essentiel est écrit en **écriture préfixe**, comme quand on écrit un objet JSON : 
+ 
+ ```
+ nom: un nom explicite 
+ ```
+ 
+ Si `nom` n'est qu'un attribut de type texte, `formule` indique que ce qui suit sera une fonction destinée à être interprétée.
+ 
+ Par exemple,
+ 
+ ```
+ formule: 
+   barème:
+     assiette: mon assiette + 100
+     tranches: 
+       - en-dessous de: 1
+         taux: 5%
+       - au-dessus de: 1
+         taux: 10%
+ ```
+ 
+ sera l'équivalent de ce code Javascript suivant : 
+ 
+ ```
+ scale(
+   myTaxBase + 100,
+   [{under: 1, rate: 0.05}, {above: 1, rate: 0.1}]
+ )
+ ```
+ 
+ L'opérateur `barème` (le nom de la fonction) précède les opérandes `assiette` et `tranches`.
+ 
+ > le strict équivalent serait de passer à la fonction barème non pas 2 arguments, mais un seul argument de type objet, ce qui est possible dans d'autres langages où les arguments d'une fonction peuvent être nommés.
+
+
+A l'inverse, on peut remarquer que les portions `mon assiette + 100` et `5%` sont en **écriture infixe ou suffixe** : l'opérateur, `+` ou `%`, n'est pas déclaré avant les opérandes. 
+
+Ces expressions sont forcément des valeurs de l'objet YAML, donc en fin d'arbre, alors que les mécanismes sont des attributs.
+
+
