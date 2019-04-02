@@ -1,5 +1,3 @@
-Pour discuter librement du sujet qui est consolidé ici, rendez-vous sur [cette issue](https://github.com/sgmap/syso/issues/113).
-
 Dans le simulateur d'embauche, nous traitons les cotisations sociales, taxes, impôts, aides, réductions qui impactent la somme à payer mensuellement par l'entreprise pour embaucher et celle que le salarié touchera sur son compte bancaire. 
 
 Il faut bien comprendre que nous traitons donc de plusieurs codes : sécurité sociale, impôts, travail... Et inversement, quand on parle de "droit du travail du salarié", par exemple de son salaire minimum, mieux vaut être capable de lui parler de salaire net : les outils pratiques pour les citoyens sont traversent les codes. 
