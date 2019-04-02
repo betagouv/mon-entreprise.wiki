@@ -20,30 +20,33 @@ Ce framework propulse déjà 2 sites en production, [mon-entreprise.fr](https://
 
 Cet idéal passe aujourd'hui par une étap de compris : un code lisible écrit en français dans le format YAML, qui fait appel à des fonctions que l'on nomme mécanismes écrites en Javascript. 
 
-Par exemple, pour un modèle de calcul fiscale, le code YAML ressemble à ça : 
+Par exemple, pour un modèle de calcul fiscal, le code YAML ressemble à ça : 
 
 ```
-- nom: assiette
+
+- nom: revenu brut
   format: €
 
-- nom: base variable
+- nom: taux
   formule: 
     variations: 
-      - si: région = 'terre du milieu'
-
+      - si: région = 'mordor'
+				alors: 6%
+      - si: région = 'rohan'
+				alors: 3%
 
 - nom: Taxe sur la fortune
   formule:
     barème:
-      assiette: assiette
-      multiplicateur: base variable
+      assiette: revenu brut
       tranches:
-        - en-dessous de: 1
-          taux: 4.65%
-        - de: 1
-          à: 3
-          taux: 3%
-        - au-dessus de: 3
-          taux: 1%
+        - en-dessous de: 1000
+          taux: taux
+        - de: 1000
+          à: 3000
+          taux: taux * 1.5
+        - au-dessus de: 3000
+          taux: taux * 2
+          
 ```
  
