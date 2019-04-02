@@ -116,3 +116,39 @@ A l'inverse, on peut remarquer que les portions `mon assiette + 100` et `5%` son
 Ces expressions sont forcément des valeurs de l'objet YAML, donc en fin d'arbre, alors que les mécanismes sont des attributs.
 
 
+## Grammaire des expressions
+
+Nous avons construit une grammaire pour définir les expressions comprises par le moteur. Elle utilise la librairie Nearley.js et elle se trouve [ici](https://github.com/betagouv/syso/blob/master/source/engine/grammar.ne). Nous sommes en train de lister des exemples d'usages : [travail en cours](https://github.com/betagouv/syso/blob/master/source/engine/expressions-tests.yaml).
+
+Elle est destinée à s'étendre, par exemple en permettant des opérations arithmétiques plus complexes avec des parenthèses, ou encore en laissant l'utilisateur écrire des nombres lisibles : 450 000 au lieu de 450000.
+
+## Mécanismes
+
+Les mécanismes sont des fonctions de calcul implémentées en Javascript. Nous proposons une bibliothèque de mécanisme pour l'instant assez limitée, mais comprenant les grands mécanismes de base de la fiscalité. Ils sont listés [ici](https://github.com/betagouv/syso/blob/master/source/engine/known-mecanisms.yaml).
+
+Supposons que j'implémente un nouveau modèle fiscal, et je me rend compte que les législateurs ont innové avec un nouveau dispositif indisponible ici. Impossible de le code à la volée pour ce cas d'usage ! Je dois implémenter un nouveau mécanisme en codant un bout de Javascript, le décrire, puis ajouter une battterie de tests. 
+
+Ces tests, listés [ici](https://github.com/betagouv/syso/tree/master/test/mécanismes), permettent d'assurer : 
+- que le calcul est bon pour l'ensemble des cas prévus par son auteur
+- que les autres développeurs comprennent son principe et son périmètre
+- [prochainement] que la fonction de calcul soit expliquée en ligne à tout le monde à travers des exemples (car c'est compliqué de faire comprendre du JS)
+
+L'implémentation du mécanisme requiert plusieurs étapes : 
+
+- interpréter ses arguments YAML, par exemple `tranches` et `assiette` dans notre exemple.
+- fournir une fonction d'évaluation qui va faire les calculs
+- collecter les variables manquantes
+- fournir une explication visuelle
+
+
+En ce qui concerne l'implémentation de ces mécanismes, c'est là où le bat blesse pour l'instant : fichiers JS trop gros contenant beaucoup de mécanismes, 3 méthodes d'implémentation non documentées...
+
+
+## Variables manquantes
+
+[à venir]
+
+## Explication des mécanismes 
+
+
+[à venir]
