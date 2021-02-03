@@ -8,7 +8,7 @@ Dans le but de rédiger des règles Publicodes traitant d'une loi donnée, on po
 - Lois:
     - 🧠 **A retenir:** le titre du texte d'une loi qui a été promulguée, utile pour s'y référer, par exemple la [Loi d'Orientation des Mobilités ou "LOM"][LOM].
     - Les articles d'une loi elle-même, par
-      exemple [les articles de la loi de financement de la sécu pour 2018][loi secu 2018]. En général il n'est pas nécessaire de s'y référer car les loi sont codifiées (on les retrouve dans les différents codes).
+      exemple [les articles de la loi de financement de la sécu pour 2018][loi secu 2018]. En général il n'est pas nécessaire de s'y référer car les lois sont codifiées (on les retrouve dans les différents codes).
     - 🧠 **A retenir:** au sein d'un code, les articles de loi modifiés par une loi donnée, par exemple dans le [code de la sécurité sociale, l'article traitant de l'organisation du régime général][code secu] ou encore dans le [code général des impôts, l'article listant les éxonérations][cgi].
 - Règlements:
     - Décrets
